@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Memories for Kiran</title><link rel="stylesheet" href="style.css"></head>
+<body><nav><a class="brand" href="index.html">Kiran's Day 💗</a><div><a href="index.html">Home</a><a href="memories.html">Memories</a><a href="letter.html">A Letter</a><a href="surprise.html">Surprise</a></div></nav>
+<main class="page"><p class="eyebrow">Little moments, big smiles</p><h1>Our <span>Memories</span> 📸</h1><p class="lead">A small gallery of lovely moments. Tap a photo to see it bigger.</p>
+<div class="gallery">
+  <img src="photo1.jpg" alt="Memory 1" onclick="zoom(this)"><img src="photo2.jpg" alt="Memory 2" onclick="zoom(this)">
+  <img src="photo3.jpg" alt="Memory 3" onclick="zoom(this)"><img src="photo4.jpg" alt="Memory 4" onclick="zoom(this)">
+  <img src="photo5.jpg" alt="Memory 5" onclick="zoom(this)"><img src="photo6.jpg" alt="Memory 6" onclick="zoom(this)">
+  <img src="photo7.jpg" alt="Memory 7" onclick="zoom(this)">
+</div><p class="hint">If a photo doesn't appear, check that photo1.jpg to photo7.jpg are in the same folder as this page.</p></main>
+<div id="lightbox" onclick="this.style.display='none'"><img id="largePhoto" alt="Expanded memory"></div><script src="script.js"></script><footer>Every memory is a little treasure 💗</footer></body></html>
